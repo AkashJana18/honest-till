@@ -1,0 +1,46 @@
+{
+  "name": "honest-till",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A shop till on Stellar: cashiers can take payments and give refunds, but cannot take the money.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "postinstall": "tsx scripts/aceternity.ts",
+    "start": "vite --open",
+    "verify": "tsx scripts/verify.ts",
+    "test": "vitest run",
+    "typecheck": "tsc",
+    "build": "tsc && vite build",
+    "contract": "stellar contract build --package honest-till --out-dir public && stellar contract bindings typescript --wasm public/honest_till.wasm --output-dir target/bindings --overwrite && tsx scripts/bindings.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource-variable/geist-mono": "^6.0.0",
+    "@stellar/stellar-sdk": "^17.5.0",
+    "@stellar/varial-sdk": "^7.0.0",
+    "buffer": "^6.0.3",
+    "clsx": "^2.1.1",
+    "motion": "^15.0.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

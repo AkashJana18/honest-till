@@ -1,0 +1,17 @@
+[package]
+name = "honest-till"
+description = "A shop till on Stellar: cashiers can take payments and give refunds, but cannot take the money."
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+proptest = "1"
