@@ -2,6 +2,9 @@
 
 **A shop till on Stellar. Cashiers can take payments and give refunds. They cannot take the money.**
 
+**Try it now: [honest-till.akashjana.tech](https://honest-till.akashjana.tech)** (Stellar testnet, practice
+money, no wallet or sign-up)
+
 ![The demo: a cashier, a customer and the shop's owner side by side](docs/demo.jpg)
 
 Whoever can press "refund" can usually refund themselves. Employee theft is
@@ -23,7 +26,8 @@ Each shift ends in a closing report that the contract adds up itself. No functio
 
 ## How to run
 
-You need [Node.js](https://nodejs.org) 22.12 or newer. No wallet, account, key or `.env` file.
+Open the [live site](https://honest-till.akashjana.tech), or run it on your own computer. For that you
+need [Node.js](https://nodejs.org) 22.12 or newer. No wallet, account, key or `.env` file.
 
 ```bash
 npm install && npm start
@@ -108,8 +112,9 @@ withdrawal.
 - **Customers need a wallet that can call contracts, and a little XLM for the fee.** The app supports
   the Varial browser extension and a built-in practice wallet. Connecting Varial has been built but
   not yet tested with a real extension.
-- **Scanning with a real phone needs the app to be hosted.** On `localhost`, a QR code points at your
-  own computer. The demo has a button that stands in for the camera.
+- **To scan with a real phone, use the live site.** On `localhost`, a QR code points at your own
+  computer. A new practice wallet has to press **Get practice money** before it can pay. The demo has
+  a button that stands in for the camera.
 - **Sales older than 120 days go into Stellar's archive.** They can be restored, not lost.
 
 ## Tests
