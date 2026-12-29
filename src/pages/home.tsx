@@ -104,16 +104,6 @@ export function HomePage() {
       </section>
 
       <RobberyBoard />
-
-      <section className="closing">
-        <h2>What it can't do</h2>
-        <p>
-          It can't stop a cashier who goes around the till, by pocketing cash or giving goods away. It
-          protects the money once it is in. It runs on the test network and has not been audited, so
-          don't use it with real money yet.
-        </p>
-        <CallToAction href="#/demo">Try a working shop</CallToAction>
-      </section>
     </div>
   );
 }
